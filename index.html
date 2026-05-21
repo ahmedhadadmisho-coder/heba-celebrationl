@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Heba ✨ - الاحتفال الخاص</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body { overflow: hidden; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #1a0033 0%, #2d0052 50%, #1a0033 100%); color: white; height: 100vh; height: 100dvh; width: 100vw; }
+        .background-glow { position: absolute; width: 200%; height: 200%; background: radial-gradient(circle at center, rgba(138, 43, 226, 0.15), transparent 70%); animation: glow-pulse 8s infinite alternate; top: -50%; left: -50%; z-index: -1; }
+        @keyframes glow-pulse { from { transform: scale(1); } to { transform: scale(1.2); } }
+        .star { position: absolute; width: 2px; height: 2px; background: white; border-radius: 50%; opacity: 0.6; animation: twinkle 3s infinite; }
+        @keyframes twinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+        .scene { position: absolute; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; transition: opacity 1s ease-in-out; opacity: 1; padding: 20px; }
+        .scene.hidden { display: none; opacity: 0; }
+        #countdown-container { font-size: clamp(80px, 25vw, 150px); font-weight: bold; color: #ff00ff; text-shadow: 0 0 30px rgba(255, 0, 255, 0.8), 0 0 60px rgba(138, 43, 226, 0.6); animation: countdown-pulse 1s infinite; }
+        @keyframes countdown-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+        .hidden-element { display: none; opacity: 0; }
+        #date-display { font-size: clamp(24px, 8vw, 48px); color: #00ffff; text-shadow: 0 0 20px rgba(0, 255, 255, 0.8); margin-bottom: 20px; animation: fade-in 1.5s ease-in-out forwards; }
+        #moon-container { font-size: clamp(60px, 15vw, 100px); margin: 15px 0; animation: moon-descend 2s ease-in-out forwards; }
+        #name-display { font-size: clamp(40px, 12vw, 80px); font-weight: bold; background: linear-gradient(45deg, #ff00ff, #00ffff, #ff00ff); background-size: 200% 200%; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; animation: name-shimmer 3s infinite, name-appear 2s ease-in-out forwards; text-shadow: 0 0 30px rgba(255, 0, 255, 0.4); }
+        @keyframes fade-in { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes moon-descend { from { opacity: 0; transform: translateY(-100px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes name-shimmer { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+        @keyframes name-appear { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: scale(1); } }
+        #start-btn, #trait-btn { margin-top: 30px; padding: 15px 40px; border: 2px solid #ff00ff; border-radius: 50px; background: rgba(255, 0, 255, 0.1); color: #ff00ff; font-size: 18px; font-weight: bold; cursor: pointer; transition: all 0.3s ease; animation: fade-in 1s ease-in-out forwards; }
+        .arrow-button { margin-top: 30px; width: 65px; height: 65px; border: 2px solid #00ffff; border-radius: 50%; background: rgba(0, 255, 255, 0.1); color: #00ffff; font-size: 28px; display: flex; align-items: center; justify-content: center; }
+    </style>
+</head>
+<body>
+    <h1 style="text-align:center;margin-top:50px;">ملف جاهز 🎉</h1>
+</body>
+</html>
